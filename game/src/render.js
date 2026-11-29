@@ -586,7 +586,7 @@ function drawRightPanels(ctx, world) {
   ctx.fillText(`${s.firefliesTucked} of ${FIREFLY_COUNT} tucked in`, 1036, 458);
   ctx.fillStyle = PALETTE.muted;
   ctx.font = `600 12px ${FONT}`;
-  ctx.fillText('each one hushes the room a little more', 1036, 480);
+  ctx.fillText('each one hushes the room', 1036, 480);
 }
 
 function drawBanner(ctx, s) {
